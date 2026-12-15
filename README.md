@@ -75,3 +75,4 @@ Sidechain routing works in VST3 and AAX hosts that expose aux inputs. VST2 hosts
 Molekular is a product of Native Instruments GmbH. This page documents release notes and update guidance for the Windows edition. Product names and trademarks are the property of their respective owners.
 
 <!-- m:7800d332ee -->
+
